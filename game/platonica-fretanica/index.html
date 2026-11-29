@@ -4,45 +4,221 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Platonica Fretanica</title>
+<meta name="description" content="こわれた ねこ の AI に、プログラム を かいて あげよう。iPhone・iPad・iPhone Duo の 物語 と パズル の ゲーム。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Platonica Fretanica">
+<meta property="og:description" content="ねこ の きおく を、プログラム で なおす">
+<meta property="og:url" content="https://freddi.dev/game/platonica-fretanica/">
+<meta property="og:image" content="https://freddi.dev/game/platonica-fretanica/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="top.css">
 </head>
-<body>
+<body class="top">
+<header class="bar">
+  <div class="wrap">
+    <a class="home" href="./"><img src="img/icon-256.webp" alt="" width="28" height="28">Platonica Fretanica</a>
+    <nav aria-label="ページ"><a href="./" aria-current="page">トップ</a><a href="privacy.html">プライバシー ポリシー</a><a href="support.html">サポート</a><a href="credits.html">クレジット</a></nav>
+  </div>
+</header>
+
 <main>
-  <header>
-    <img src="icon.png" alt="">
-    <div><div class="t">Platonica Fretanica</div><div class="s">ねこ の きおく を、プログラム で なおす</div></div>
-  </header>
-  <nav><a href="./">トップ</a><a href="privacy.html">プライバシー ポリシー</a><a href="support.html">サポート</a><a href="credits.html">クレジット</a></nav>
+  <figure class="hero">
+    <picture>
+      <source media="(max-width: 640px)" srcset="img/hero-sq-800.webp 800w, img/hero-sq-1200.webp 1200w" sizes="100vw" width="3840" height="2560">
+      <img src="img/hero-1440.webp" srcset="img/hero-1440.webp 1440w, img/hero-2400.webp 2400w" sizes="(max-width: 1600px) 100vw, 1600px" width="3840" height="1646" fetchpriority="high" alt="Platonica Fretanica。音符 の なか で ほほえむ ねこ と、プログラム を かいた 紙、回路 の 基板">
+    </picture>
+  </figure>
 
-  <div class="card">
-    <p>白い画面の中で、ひとりぼっちの ねこ が あなたを待っています。<br>
-    ねこ は、こわれた AI。穴のあいた日本語のプログラムに パーツを はめこんで、ねこ を なおしていく 物語 と パズル の ゲームです。</p>
-    <p class="note">iPhone・iPad・iPhone Duo に対応。3日目まで無料、4日目からは「完全版」（買い切り）で遊べます。</p>
+  <div class="wrap">
+    <section class="product" aria-labelledby="app-title">
+      <img class="icon" src="img/icon-256.webp" width="256" height="256" alt="Platonica Fretanica の アイコン">
+      <div>
+        <h1 id="app-title">Platonica Fretanica</h1>
+        <p class="sub">ねこ の きおく を、プログラム で なおす</p>
+        <p class="dev"><a href="https://freddi.dev">勇者野良猫の部屋</a></p>
+        <div class="row">
+          <span class="chip">開発中</span>
+          <span class="iap">3日目まで無料<br>App 内課金あり</span>
+        </div>
+      </div>
+    </section>
+
+    <ul class="facts" aria-label="このゲーム の 情報">
+      <li><span class="k">年齢</span><span class="v">9+</span><span class="c">9歳以上</span></li>
+      <li><span class="k">カテゴリ</span><span class="v">ゲーム</span><span class="c">パズル・<wbr>アドベンチャー</span></li>
+      <li><span class="k">言語</span><span class="v">JA</span><span class="c">日本語</span></li>
+      <li><span class="k">価格</span><span class="v">無料</span><span class="c">3日目まで遊べます</span></li>
+      <li><span class="k">完全版</span><span class="v">¥1,000</span><span class="c">4日目から最後まで・<wbr>買い切り</span></li>
+    </ul>
+
+    <section aria-labelledby="shots-title">
+      <div class="sec-head">
+        <h2 id="shots-title">スクリーンショット</h2>
+        <div class="seg" role="tablist" aria-label="端末">
+          <button type="button" role="tab" id="tab-iphone" aria-controls="panel-iphone" aria-selected="true">iPhone</button>
+          <button type="button" role="tab" id="tab-ipad" aria-controls="panel-ipad" aria-selected="false" tabindex="-1">iPad</button>
+          <button type="button" role="tab" id="tab-duo" aria-controls="panel-duo" aria-selected="false" tabindex="-1">iPhone Duo</button>
+        </div>
+      </div>
+      <div class="gallery" id="panel-iphone" role="tabpanel" aria-labelledby="tab-iphone" data-device="iphone">
+        <ul class="shots-row" tabindex="0" aria-label="iPhone の スクリーンショット">
+          <li><img src="img/iphone-01_cat-800.webp" srcset="img/iphone-01_cat-800.webp 800w, img/iphone-01_cat-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「ひとりぼっち の ねこ が、きみ を まって いる」ねこ と はなす 画面（1/6）"></li>
+          <li><img src="img/iphone-02_program-800.webp" srcset="img/iphone-02_program-800.webp 800w, img/iphone-02_program-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「パーツ を はめる だけ。プログラム で ねこ を なおそう」穴 の あいた プログラム に パーツ を はめる 画面（2/6）"></li>
+          <li><img src="img/iphone-03_system-800.webp" srcset="img/iphone-03_system-800.webp 800w, img/iphone-03_system-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「13 の 部品 を、ひとつ ずつ つなぎなおす」ねこ の からだ の システム図（3/6）"></li>
+          <li><img src="img/iphone-04_circuit-800.webp" srcset="img/iphone-04_circuit-800.webp 800w, img/iphone-04_circuit-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「プログラム の その さき へ。回路 も、部品 も」回路 を つなぐ 画面（4/6）"></li>
+          <li><img src="img/iphone-05_challenge-800.webp" srcset="img/iphone-05_challenge-800.webp 800w, img/iphone-05_challenge-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「物語 の あと は、チャレンジ モード」チャレンジ モード の 画面（5/6）"></li>
+          <li><img src="img/iphone-06_title-800.webp" srcset="img/iphone-06_title-800.webp 800w, img/iphone-06_title-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「ねこ と きみ の、みじかい ふゆ の 物語」タイトル 画面（6/6）"></li>
+        </ul>
+        <button class="nav-btn prev" type="button" aria-label="前 の 画面">‹</button>
+        <button class="nav-btn next" type="button" aria-label="次 の 画面">›</button>
+      </div>
+      <div class="gallery" id="panel-ipad" role="tabpanel" aria-labelledby="tab-ipad" data-device="ipad" hidden>
+        <ul class="shots-row" tabindex="0" aria-label="iPad の スクリーンショット">
+          <li><img src="img/ipad-01_cat-600.webp" srcset="img/ipad-01_cat-600.webp 600w, img/ipad-01_cat-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「ひとりぼっち の ねこ が、きみ を まって いる」ねこ と はなす 画面（1/6）"></li>
+          <li><img src="img/ipad-02_program-600.webp" srcset="img/ipad-02_program-600.webp 600w, img/ipad-02_program-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「パーツ を はめる だけ。プログラム で ねこ を なおそう」穴 の あいた プログラム に パーツ を はめる 画面（2/6）"></li>
+          <li><img src="img/ipad-03_system-600.webp" srcset="img/ipad-03_system-600.webp 600w, img/ipad-03_system-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「13 の 部品 を、ひとつ ずつ つなぎなおす」ねこ の からだ の システム図（3/6）"></li>
+          <li><img src="img/ipad-04_circuit-600.webp" srcset="img/ipad-04_circuit-600.webp 600w, img/ipad-04_circuit-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「プログラム の その さき へ。回路 も、部品 も」回路 を つなぐ 画面（4/6）"></li>
+          <li><img src="img/ipad-05_challenge-600.webp" srcset="img/ipad-05_challenge-600.webp 600w, img/ipad-05_challenge-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「物語 の あと は、チャレンジ モード」チャレンジ モード の 画面（5/6）"></li>
+          <li><img src="img/ipad-06_title-600.webp" srcset="img/ipad-06_title-600.webp 600w, img/ipad-06_title-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「ねこ と きみ の、みじかい ふゆ の 物語」タイトル 画面（6/6）"></li>
+        </ul>
+        <button class="nav-btn prev" type="button" aria-label="前 の 画面">‹</button>
+        <button class="nav-btn next" type="button" aria-label="次 の 画面">›</button>
+      </div>
+      <div class="gallery" id="panel-duo" role="tabpanel" aria-labelledby="tab-duo" data-device="duo" hidden>
+        <ul class="shots-row" tabindex="0" aria-label="iPhone Duo の スクリーンショット">
+          <li><img src="img/duo-01_cat-760.webp" srcset="img/duo-01_cat-760.webp 760w, img/duo-01_cat-1200.webp 1200w" sizes="(max-width: 720px) 78vw, 560px" width="2853" height="2007" loading="lazy" decoding="async" alt="「ひとりぼっち の ねこ が、きみ を まって いる」ねこ と はなす 画面（1/6）"></li>
+          <li><img src="img/duo-02_program-760.webp" srcset="img/duo-02_program-760.webp 760w, img/duo-02_program-1200.webp 1200w" sizes="(max-width: 720px) 78vw, 560px" width="2853" height="2007" loading="lazy" decoding="async" alt="「パーツ を はめる だけ。プログラム で ねこ を なおそう」穴 の あいた プログラム に パーツ を はめる 画面（2/6）"></li>
+          <li><img src="img/duo-03_system-760.webp" srcset="img/duo-03_system-760.webp 760w, img/duo-03_system-1200.webp 1200w" sizes="(max-width: 720px) 78vw, 560px" width="2853" height="2007" loading="lazy" decoding="async" alt="「13 の 部品 を、ひとつ ずつ つなぎなおす」ねこ の からだ の システム図（3/6）"></li>
+          <li><img src="img/duo-04_circuit-760.webp" srcset="img/duo-04_circuit-760.webp 760w, img/duo-04_circuit-1200.webp 1200w" sizes="(max-width: 720px) 78vw, 560px" width="2853" height="2007" loading="lazy" decoding="async" alt="「プログラム の その さき へ。回路 も、部品 も」回路 を つなぐ 画面（4/6）"></li>
+          <li><img src="img/duo-05_challenge-760.webp" srcset="img/duo-05_challenge-760.webp 760w, img/duo-05_challenge-1200.webp 1200w" sizes="(max-width: 720px) 78vw, 560px" width="2853" height="2007" loading="lazy" decoding="async" alt="「物語 の あと は、チャレンジ モード」チャレンジ モード の 画面（5/6）"></li>
+          <li><img src="img/duo-06_title-760.webp" srcset="img/duo-06_title-760.webp 760w, img/duo-06_title-1200.webp 1200w" sizes="(max-width: 720px) 78vw, 560px" width="2853" height="2007" loading="lazy" decoding="async" alt="「ねこ と きみ の、みじかい ふゆ の 物語」タイトル 画面（6/6）"></li>
+        </ul>
+        <button class="nav-btn prev" type="button" aria-label="前 の 画面">‹</button>
+        <button class="nav-btn next" type="button" aria-label="次 の 画面">›</button>
+      </div>
+      <p class="note shots-note">※ 画面は開発中のものです。</p>
+    </section>
+
+    <section class="desc clamped" aria-label="説明">
+      <div class="body" id="desc-body">
+        <p class="lead">こわれた ねこ の AI に、プログラム を かいて あげよう。ゆき が ふる まで の みじかい ふゆ、ふたり で すごす 物語 と パズル。</p>
+        <p>白い画面の中で、ひとりぼっちの ねこ が あなたを待っています。<br>
+        ねこ は、こわれた AI。耳も、目も、記憶も、ところどころ 欠けています。</p>
+        <blockquote><p>「ぼく の プログラム を、なおして くれる？」</p></blockquote>
+        <p>穴のあいた日本語のプログラムに、パーツをドラッグして はめこむだけ。<br>
+        「くりかえす」「もし 〜 なら」——むずかしい言葉を知らなくても、ねこ と話しながら、少しずつプログラミングの考え方が身につきます。</p>
+
+        <h3>1日に1つ、ねこ を なおす</h3>
+        <p>プログラムが動くたびに、ねこ は 耳を取りもどし、カメラで世界を見て、なくした記憶を思い出していきます。<br>
+        そして日がたつにつれ、なおすものは プログラムだけ では なくなっていきます。<br>
+        回路をつなぎ、こわれた部品を さがし、ねこ の からだ そのもの を、あなたの手で修理していく。<br>
+        ちいさなプログラムから はじまった作業は、やがて ねこ を まるごと よみがえらせる、大きな仕事へ。</p>
+
+        <h3>えらんだことで変わる おわり</h3>
+        <p>ねこ との会話で えらんだこと、毎晩の すごし方で、物語の行き先が変わっていきます。</p>
+
+        <h3>チャレンジ モード</h3>
+        <p>物語を見とどけたあとは、もっと手ごたえのあるプログラムや回路に いどむ チャレンジ モード で遊べます。</p>
+
+        <p>ゆき が ふる まえ に。ねこ と あなた の、みじかい ふゆ の 物語。</p>
+
+        <ul>
+          <li>3日目まで無料で遊べます。4日目から最後までは「完全版」（¥1,000・買い切り）で遊べます。</li>
+          <li>iPhone、iPad、iPhone Duo（たたむ／ひらく）に対応しています。</li>
+        </ul>
+      </div>
+      <button class="more" type="button" aria-expanded="false" aria-controls="desc-body">さらに表示</button>
+    </section>
+
+    <h2>動画配信について</h2>
+    <div class="card warn">
+      <p>このゲームは、<b>2027年3月まで、ゲームパート4日目以降の動画配信（実況・動画投稿などを含む）を禁じます</b>。物語の大事なところを、はじめて遊ぶ人のために とっておいてください。</p>
+      <p>それより前に配信したい場合は、<a href="mailto:bohemianyuki@gmail.com">bohemianyuki@gmail.com</a> もしくは 作者の X アカウント（<a href="https://x.com/___freddi___">@___freddi___</a>）の DM で申請してください。<b>作者から許可の返信が届いた時点で、許可となります。</b>申請しただけでは許可になりません。返信が届くまでは、配信しないでください。</p>
+    </div>
+
+    <h2>情報</h2>
+    <dl class="info">
+      <div><dt>デベロッパ</dt><dd>勇者野良猫の部屋</dd></div>
+      <div><dt>カテゴリ</dt><dd>ゲーム（パズル・アドベンチャー）</dd></div>
+      <div><dt>対応</dt><dd>iPhone・iPad・iPhone Duo</dd></div>
+      <div><dt>言語</dt><dd>日本語</dd></div>
+      <div><dt>年齢</dt><dd>9+</dd></div>
+      <div><dt>価格</dt><dd>3日目まで無料<br>App 内課金：完全版 ¥1,000（買い切り）</dd></div>
+      <div><dt>状態</dt><dd>開発中</dd></div>
+      <div><dt>著作権</dt><dd>© 2026 勇者野良猫の部屋</dd></div>
+    </dl>
+
+    <h2>ページ</h2>
+    <ul class="links">
+      <li><a href="privacy.html">プライバシー ポリシー</a></li>
+      <li><a href="support.html">サポート・お問い合わせ</a></li>
+      <li><a href="credits.html">クレジット</a></li>
+    </ul>
+
+    <footer>© 2026 勇者野良猫の部屋</footer>
   </div>
-
-  <div class="shots">
-    <figure><img src="shots/title.jpg" alt="タイトル画面"><figcaption>タイトル</figcaption></figure>
-    <figure><img src="shots/cat.jpg" alt="ねこ との会話"><figcaption>ねこ と はなしながら、1日ずつ すすむ</figcaption></figure>
-    <figure><img src="shots/clock.jpg" alt="穴のあいたプログラム"><figcaption>穴のあいた プログラム に パーツ を はめこむ</figcaption></figure>
-    <figure><img src="shots/circuit.jpg" alt="回路をつなぐ画面"><figcaption>回路 を つないで、ねこ の 部品 を うごかす</figcaption></figure>
-    <figure><img src="shots/challenge.jpg" alt="チャレンジ モード"><figcaption>チャレンジ モード</figcaption></figure>
-  </div>
-  <p class="note">※ 画面は開発中のものです。</p>
-
-  <h2>動画配信について</h2>
-  <div class="card warn">
-    <p>このゲームは、<b>2027年3月まで、ゲームパート4日目以降の動画配信（実況・動画投稿などを含む）を禁じます</b>。物語の大事なところを、はじめて遊ぶ人のために とっておいてください。</p>
-    <p>それより前に配信したい場合は、<a href="mailto:bohemianyuki@gmail.com">bohemianyuki@gmail.com</a> もしくは 作者の X アカウント（<a href="https://x.com/___freddi___">@___freddi___</a>）の DM で申請してください。<b>作者から許可の返信が届いた時点で、許可となります。</b>申請しただけでは許可になりません。返信が届くまでは、配信しないでください。</p>
-  </div>
-
-  <h2>ページ</h2>
-  <ul>
-    <li><a href="privacy.html">プライバシー ポリシー</a></li>
-    <li><a href="support.html">サポート・お問い合わせ</a></li>
-    <li><a href="credits.html">クレジット</a></li>
-  </ul>
-
-  <footer>© 2026 勇者野良猫の部屋</footer>
 </main>
+
+<script>
+document.documentElement.classList.add("js");
+(function () {
+  // 端末 の きりかえ（タブ）
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+    update(document.getElementById(tab.getAttribute("aria-controls")));
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { select(t, false); });
+    t.addEventListener("keydown", function (e) {
+      var n = null;
+      if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+      if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (e.key === "Home") n = tabs[0];
+      if (e.key === "End") n = tabs[tabs.length - 1];
+      if (n) { e.preventDefault(); select(n, true); }
+    });
+  });
+
+  // まえ・つぎ の ボタン
+  function update(g) {
+    var row = g.querySelector(".shots-row");
+    var max = row.scrollWidth - row.clientWidth - 2;
+    g.querySelector(".prev").disabled = row.scrollLeft <= 2;
+    g.querySelector(".next").disabled = row.scrollLeft >= max;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".gallery"), function (g) {
+    var row = g.querySelector(".shots-row");
+    function step(dir) {
+      var li = row.querySelector("li");
+      var w = li ? li.getBoundingClientRect().width + 14 : row.clientWidth * 0.8;
+      row.scrollBy({ left: dir * w, behavior: "smooth" });
+    }
+    g.querySelector(".prev").addEventListener("click", function () { step(-1); });
+    g.querySelector(".next").addEventListener("click", function () { step(1); });
+    row.addEventListener("scroll", function () { update(g); }, { passive: true });
+    window.addEventListener("resize", function () { update(g); });
+    update(g);
+  });
+
+  // 説明 の「さらに表示」
+  var desc = document.querySelector(".desc");
+  var more = desc.querySelector(".more");
+  more.addEventListener("click", function () {
+    var open = desc.classList.toggle("clamped") === false;
+    more.setAttribute("aria-expanded", open ? "true" : "false");
+    more.textContent = open ? "表示を減らす" : "さらに表示";
+  });
+})();
+</script>
 </body>
 </html>
