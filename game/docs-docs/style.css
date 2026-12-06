@@ -1,36 +1,35 @@
-:root {
-  --bg: #f6f2e8; --fg: #22201c; --muted: #6b665c; --line: #d9d2c3; --card: #fffdf8; --accent: #2f6b3a;
+/* Docs! Docs! の ページ（雪 の 夜 の 役所。ゲーム と 同じ 色：紙・はんこ の 赤・配給券 の 金） */
+@font-face {
+  font-family: "DenkiChip";
+  src: url("fonts/x8y12pxDenkiChip.ttf") format("truetype");
+  font-display: swap;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #171614; --fg: #ecebe7; --muted: #a39f97; --line: #35332f; --card: #201f1c; --accent: #7fc48c; }
+:root {
+  --bg: #12141b; --fg: #ecebe6; --muted: #a2a3ab; --line: #2e313c; --card: #1b1e27; --accent: #f0c75e;
+  --paper: #e8dfc8; --ink: #2b2620; --stamp: #b2261e; --coin: #f0c75e;
+  color-scheme: dark;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0; background: var(--bg); color: var(--fg);
-  font: 16px/1.8 -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
+  font: 16px/1.85 -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", system-ui, sans-serif;
 }
 main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-header { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
 header img { width: 56px; height: 56px; border-radius: 13px; border: 1px solid var(--line); }
 header .t { font-weight: 700; font-size: 20px; line-height: 1.3; }
 header .s { color: var(--muted); font-size: 13px; }
-nav { display: flex; gap: 16px; flex-wrap: wrap; margin: 0 0 28px; font-size: 14px; }
+nav { display: flex; gap: 6px 16px; flex-wrap: wrap; margin: 0 0 28px; font-size: 14px; }
 a { color: var(--accent); }
 h1 { font-size: 24px; margin: 0 0 6px; }
 h2 { font-size: 18px; margin: 32px 0 8px; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 18px 20px; }
 .note { color: var(--muted); font-size: 13px; }
 ul { padding-left: 1.3em; }
 footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
-.todo { background: #fff3b0; color: #5a4a00; padding: 0 4px; border-radius: 4px; }
+.pixel { font-family: "DenkiChip", -apple-system, "Hiragino Sans", sans-serif; font-weight: normal; -webkit-font-smoothing: none; }
 
-.shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:12px; margin:20px 0; }
-.shots figure { margin:0; }
-.shots img { width:100%; height:auto; display:block; border-radius:10px; border:1px solid var(--line); background:#fff; }
-.shots figcaption { color:var(--muted); font-size:13px; margin-top:6px; }
-.warn { border-color:#d9a400; }
-
-.credits section { text-align:center; margin: 0 0 22px; }
-.credits h2 { font-size:14px; color:var(--muted); font-weight:600; margin:0 0 2px; }
-.credits p { margin:0; }
-.thanks { text-align:center; margin-top:36px; }
+.credits section { text-align: center; margin: 0 0 22px; }
+.credits h2 { font-size: 14px; color: var(--muted); font-weight: 600; margin: 0 0 2px; }
+.credits p { margin: 0; }
+.license { white-space: pre-wrap; font-size: 12px; line-height: 1.6; color: var(--muted); background: var(--card); border: 1px solid var(--line); padding: 14px 16px; overflow-x: auto; }

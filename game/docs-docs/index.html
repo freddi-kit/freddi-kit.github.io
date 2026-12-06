@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Docs! Docs! ｜ 近日配信</title>
+<meta name="description" content="雪の国の役所で、書類を一千万枚。なぞって書いて、配給券で機械をそろえる。選んだことで結末が変わる、iPhone・iPad・iPhone Duo のゲーム。近日配信。">
+<meta name="theme-color" content="#12141b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Docs! Docs! ｜ 近日配信">
+<meta property="og:description" content="なぞって書く、一千万枚の書類仕事。">
+<meta property="og:url" content="https://freddi.dev/game/docs-docs/">
+<meta property="og:image" content="https://freddi.dev/game/docs-docs/img/ogp.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/x8y12pxDenkiChip.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="top.css">
+</head>
+<body class="top">
+<header class="bar">
+  <div class="wrap">
+    <a class="home" href="./"><img src="img/icon-256.webp" alt="" width="28" height="28">Docs! Docs!</a>
+    <nav aria-label="ページ"><a href="./" aria-current="page">トップ</a><a href="privacy.html">プライバシー ポリシー</a><a href="support.html">サポート</a><a href="credits.html">クレジット</a></nav>
+  </div>
+</header>
+
+<main>
+  <figure class="hero">
+    <picture>
+      <source media="(max-width: 640px)" srcset="img/hero-sq-800.webp 800w, img/hero-sq-1200.webp 1200w" sizes="100vw" width="1200" height="800">
+      <img src="img/hero-1440.webp" srcset="img/hero-1440.webp 1440w, img/hero-2400.webp 2400w" sizes="(max-width: 1600px) 100vw, 1600px" width="2400" height="880" fetchpriority="high" alt="Docs! Docs!　第七区書類処理局 第三係。赤い横断幕のロゴのまわりに、雪の町や役所、書類の山の絵">
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="soon"><span class="stamp pixel">近日配信</span></div>
+  </figure>
+
+  <div class="wrap">
+    <section class="product" aria-labelledby="app-title">
+      <img class="icon" src="img/icon-256.webp" width="256" height="256" alt="Docs! Docs! の アイコン">
+      <div>
+        <h1 id="app-title">Docs! Docs!</h1>
+        <p class="sub">なぞって書く、一千万枚の書類仕事</p>
+        <p class="dev"><a href="https://freddi.dev">勇者野良猫の部屋</a></p>
+        <div class="row">
+          <span class="chip">近日配信</span>
+          <span class="iap">無料<br>App 内課金あり</span>
+        </div>
+      </div>
+    </section>
+
+    <ul class="facts" aria-label="このゲーム の 情報">
+      <li><span class="k">年齢</span><span class="v">9+</span><span class="c">9歳以上</span></li>
+      <li><span class="k">カテゴリ</span><span class="v">ゲーム</span><span class="c">シミュレーション・<wbr>アドベンチャー</span></li>
+      <li><span class="k">言語</span><span class="v">JA</span><span class="c">日本語</span></li>
+      <li><span class="k">価格</span><span class="v">無料</span><span class="c">広告あり</span></li>
+      <li><span class="k">広告をはずす</span><span class="v">¥1,000</span><span class="c">買い切り</span></li>
+    </ul>
+
+    <section class="intro" aria-label="オープニング">
+      <img src="img/play-intro1-1000.webp" width="1000" height="770" loading="lazy" decoding="async" alt="雪の降る町。アパートの並ぶ大通りに、ひとりの人が立っている">
+      <p class="lines pixel">
+        <span>ここは、ズラヴェニア共和国。</span>
+        <span>一年の うち 十一か月が、冬の 国。</span>
+        <span class="gap"></span>
+        <span>第九次計画の 達成の 式典まで、</span>
+        <span>あと 二十一日。</span>
+        <span class="gap"></span>
+        <span>今日から あなたは、</span>
+        <span>第七区書類処理局 第三係の 職員だ。</span>
+      </p>
+    </section>
+
+    <h2>遊びかた</h2>
+
+    <section class="feature">
+      <figure><img src="img/play-writing-1000.webp" width="1000" height="460" loading="lazy" decoding="async" alt="計画達成報告書を、指でなぞって書いている画面"></figure>
+      <div>
+        <span class="tag">様式 第01号</span>
+        <h3 class="pixel">書類 <mark>一千万枚</mark>。<br>なぞって 書け。</h3>
+        <p>机の横には、書類の山。その数、一千万枚。</p>
+        <p>書類を取って、紙の上を指でなぞるだけ。なぞった長さのぶん、字が埋まっていきます。1枚書くごとに「配給券」がもらえます。</p>
+      </div>
+    </section>
+
+    <section class="feature">
+      <figure><img src="img/play-machines-1000.webp" width="1000" height="460" loading="lazy" decoding="async" alt="計算機や輪転機、テレタイプが並ぶ部屋"></figure>
+      <div>
+        <span class="tag">様式 第02号</span>
+        <h3 class="pixel">配給券で、<br><mark>もっと 速く</mark>。</h3>
+        <p>書きにくいペンから、万年筆、タイプライターへ。謄写版、輪転機、そして部屋ひとつぶんの計算機まで。</p>
+        <p>機械たちは、あなたが手を止めているあいだも、書類を刷りつづけます。大雪、吹雪の停電、配達の止まる極寒日。天気予報を見て、備えを整えましょう。</p>
+      </div>
+    </section>
+
+    <section class="feature">
+      <figure><img src="img/play-usb-1000.webp" width="1000" height="460" loading="lazy" decoding="async" alt="ドアの下から差しこまれた封筒に、USB メモリが入っていた場面。届けるか、ポケットに入れるかを選ぶ"></figure>
+      <div>
+        <span class="tag">様式 第03号</span>
+        <h3 class="pixel">USB メモリ。<br><mark>動く 運命</mark>。</h3>
+        <p>ある日、ドアの下のすきまから、茶色い封筒が差しこまれていました。中には、小さな灰色の USB メモリ。</p>
+        <p>係長に届けるか、だまってポケットに入れるか。</p>
+      </div>
+    </section>
+
+    <section class="feature">
+      <figure><img src="img/play-letter-1000.webp" width="1000" height="460" loading="lazy" decoding="async" alt="妹のリナからの手紙と、返事を選ぶ画面"></figure>
+      <div>
+        <span class="tag">様式 第04号</span>
+        <h3 class="pixel">妹からの 手紙。<br><mark>変わる 未来</mark>。</h3>
+        <p>遠くにいる妹のリナから、ときどき手紙が届きます。返事に何を書くか。何を届け、何を隠すか。</p>
+        <p>あなたの選んだことで、式典の朝の結末が変わる、マルチエンディングの物語です。</p>
+      </div>
+    </section>
+
+    <section class="feature">
+      <figure><img src="img/play-room-1000.webp" width="1000" height="460" loading="lazy" decoding="async" alt="ソファと赤いじゅうたん、くまのぬいぐるみ、ストーブを置いた部屋"></figure>
+      <div>
+        <span class="tag">様式 第05号</span>
+        <h3 class="pixel">部屋は、好きに<br><mark>模様替え</mark>。</h3>
+        <p>机も、機械も、家具も、升目の上に好きに置けます。</p>
+        <p>赤い壁紙に金の像。ソファとぬいぐるみ。石炭ストーブに冷蔵庫。書類の山の中に、あなたの仕事部屋を作りましょう。</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="shots-title">
+      <div class="sec-head">
+        <h2 id="shots-title">スクリーンショット</h2>
+        <div class="seg" role="tablist" aria-label="端末">
+          <button type="button" role="tab" id="tab-iphone" aria-controls="panel-iphone" aria-selected="true">iPhone</button>
+          <button type="button" role="tab" id="tab-ipad" aria-controls="panel-ipad" aria-selected="false" tabindex="-1">iPad</button>
+          <button type="button" role="tab" id="tab-duo" aria-controls="panel-duo" aria-selected="false" tabindex="-1">iPhone Duo</button>
+        </div>
+      </div>
+      <div class="gallery" id="panel-iphone" role="tabpanel" aria-labelledby="tab-iphone" data-device="iphone">
+        <ul class="shots-row" tabindex="0" aria-label="iPhone の スクリーンショット">
+          <li><img src="img/iphone-01_intro1-800.webp" srcset="img/iphone-01_intro1-800.webp 800w, img/iphone-01_intro1-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「冬の 国の、書類 処理局。」式典まで あと 二十一日。山は 一千万枚。（1/9）"></li>
+          <li><img src="img/iphone-02_writing-800.webp" srcset="img/iphone-02_writing-800.webp 800w, img/iphone-02_writing-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「書類 一千万枚。なぞって 書け。」指で なぞるだけ。だれでも 書ける。（2/9）"></li>
+          <li><img src="img/iphone-03_machines-800.webp" srcset="img/iphone-03_machines-800.webp 800w, img/iphone-03_machines-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「配給券で、もっと 速く。」ペンを 買いかえ、機械を ならべる。（3/9）"></li>
+          <li><img src="img/iphone-04_usb-800.webp" srcset="img/iphone-04_usb-800.webp 800w, img/iphone-04_usb-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「USB メモリ。動く 運命。」書類の 山に まぎれていた。届けるか、隠すか。（4/9）"></li>
+          <li><img src="img/iphone-05_letter-800.webp" srcset="img/iphone-05_letter-800.webp 800w, img/iphone-05_letter-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「妹からの 手紙。変わる 未来。」選んだ ことで 結末が 分かれる、マルチエンディング。（5/9）"></li>
+          <li><img src="img/iphone-06_room-800.webp" srcset="img/iphone-06_room-800.webp 800w, img/iphone-06_room-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「部屋は、好きに 模様替え。」赤い 壁紙、赤い 旗、金の 像。（6/9）"></li>
+          <li><img src="img/iphone-07_room-800.webp" srcset="img/iphone-07_room-800.webp 800w, img/iphone-07_room-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「ソファで ひと休みの 部屋。」大きな ぬいぐるみも、置ける。（7/9）"></li>
+          <li><img src="img/iphone-08_room-800.webp" srcset="img/iphone-08_room-800.webp 800w, img/iphone-08_room-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「ストーブで あたたかい 部屋。」書類の 山の 中で、暮らすように 働く。（8/9）"></li>
+          <li><img src="img/iphone-09_title-800.webp" srcset="img/iphone-09_title-800.webp 800w, img/iphone-09_title-1400.webp 1400w" sizes="(max-width: 800px) 78vw, 620px" width="2868" height="1320" loading="lazy" decoding="async" alt="「第七区書類処理局へ、ようこそ。」無料で 遊べる。iPhone・iPad・iPhone Duo。（9/9）"></li>
+        </ul>
+        <button class="nav-btn prev" type="button" aria-label="前 の 画面">‹</button>
+        <button class="nav-btn next" type="button" aria-label="次 の 画面">›</button>
+      </div>
+      <div class="gallery" id="panel-ipad" role="tabpanel" aria-labelledby="tab-ipad" data-device="ipad" hidden>
+        <ul class="shots-row" tabindex="0" aria-label="iPad の スクリーンショット">
+          <li><img src="img/ipad-01_intro1-600.webp" srcset="img/ipad-01_intro1-600.webp 600w, img/ipad-01_intro1-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「冬の 国の、書類 処理局。」式典まで あと 二十一日。山は 一千万枚。（1/9）"></li>
+          <li><img src="img/ipad-02_writing-600.webp" srcset="img/ipad-02_writing-600.webp 600w, img/ipad-02_writing-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「書類 一千万枚。なぞって 書け。」指で なぞるだけ。だれでも 書ける。（2/9）"></li>
+          <li><img src="img/ipad-03_machines-600.webp" srcset="img/ipad-03_machines-600.webp 600w, img/ipad-03_machines-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「配給券で、もっと 速く。」ペンを 買いかえ、機械を ならべる。（3/9）"></li>
+          <li><img src="img/ipad-04_usb-600.webp" srcset="img/ipad-04_usb-600.webp 600w, img/ipad-04_usb-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「USB メモリ。動く 運命。」書類の 山に まぎれていた。届けるか、隠すか。（4/9）"></li>
+          <li><img src="img/ipad-05_letter-600.webp" srcset="img/ipad-05_letter-600.webp 600w, img/ipad-05_letter-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「妹からの 手紙。変わる 未来。」選んだ ことで 結末が 分かれる、マルチエンディング。（5/9）"></li>
+          <li><img src="img/ipad-06_room-600.webp" srcset="img/ipad-06_room-600.webp 600w, img/ipad-06_room-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「部屋は、好きに 模様替え。」赤い 壁紙、赤い 旗、金の 像。（6/9）"></li>
+          <li><img src="img/ipad-07_room-600.webp" srcset="img/ipad-07_room-600.webp 600w, img/ipad-07_room-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「ソファで ひと休みの 部屋。」大きな ぬいぐるみも、置ける。（7/9）"></li>
+          <li><img src="img/ipad-08_room-600.webp" srcset="img/ipad-08_room-600.webp 600w, img/ipad-08_room-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「ストーブで あたたかい 部屋。」書類の 山の 中で、暮らすように 働く。（8/9）"></li>
+          <li><img src="img/ipad-09_title-600.webp" srcset="img/ipad-09_title-600.webp 600w, img/ipad-09_title-960.webp 960w" sizes="(max-width: 540px) 56vw, 300px" width="2064" height="2752" loading="lazy" decoding="async" alt="「第七区書類処理局へ、ようこそ。」無料で 遊べる。iPhone・iPad・iPhone Duo。（9/9）"></li>
+        </ul>
+        <button class="nav-btn prev" type="button" aria-label="前 の 画面">‹</button>
+        <button class="nav-btn next" type="button" aria-label="次 の 画面">›</button>
+      </div>
+      <div class="gallery" id="panel-duo" role="tabpanel" aria-labelledby="tab-duo" data-device="duo" hidden>
+        <ul class="shots-row" tabindex="0" aria-label="iPhone Duo の スクリーンショット">
+          <li><img src="img/duo-01_intro1-760.webp" srcset="img/duo-01_intro1-760.webp 760w, img/duo-01_intro1-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「冬の 国の、書類 処理局。」式典まで あと 二十一日。山は 一千万枚。（1/9）"></li>
+          <li><img src="img/duo-02_writing-760.webp" srcset="img/duo-02_writing-760.webp 760w, img/duo-02_writing-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「書類 一千万枚。なぞって 書け。」指で なぞるだけ。だれでも 書ける。（2/9）"></li>
+          <li><img src="img/duo-03_machines-760.webp" srcset="img/duo-03_machines-760.webp 760w, img/duo-03_machines-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「配給券で、もっと 速く。」ペンを 買いかえ、機械を ならべる。（3/9）"></li>
+          <li><img src="img/duo-04_usb-760.webp" srcset="img/duo-04_usb-760.webp 760w, img/duo-04_usb-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「USB メモリ。動く 運命。」書類の 山に まぎれていた。届けるか、隠すか。（4/9）"></li>
+          <li><img src="img/duo-05_letter-760.webp" srcset="img/duo-05_letter-760.webp 760w, img/duo-05_letter-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「妹からの 手紙。変わる 未来。」選んだ ことで 結末が 分かれる、マルチエンディング。（5/9）"></li>
+          <li><img src="img/duo-06_room-760.webp" srcset="img/duo-06_room-760.webp 760w, img/duo-06_room-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「部屋は、好きに 模様替え。」赤い 壁紙、赤い 旗、金の 像。（6/9）"></li>
+          <li><img src="img/duo-07_room-760.webp" srcset="img/duo-07_room-760.webp 760w, img/duo-07_room-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「ソファで ひと休みの 部屋。」大きな ぬいぐるみも、置ける。（7/9）"></li>
+          <li><img src="img/duo-08_room-760.webp" srcset="img/duo-08_room-760.webp 760w, img/duo-08_room-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「ストーブで あたたかい 部屋。」書類の 山の 中で、暮らすように 働く。（8/9）"></li>
+          <li><img src="img/duo-09_title-760.webp" srcset="img/duo-09_title-760.webp 760w, img/duo-09_title-1200.webp 1200w" sizes="(max-width: 670px) 78vw, 520px" width="2853" height="2007" loading="lazy" decoding="async" alt="「第七区書類処理局へ、ようこそ。」無料で 遊べる。iPhone・iPad・iPhone Duo。（9/9）"></li>
+        </ul>
+        <button class="nav-btn prev" type="button" aria-label="前 の 画面">‹</button>
+        <button class="nav-btn next" type="button" aria-label="次 の 画面">›</button>
+      </div>
+      <p class="note shots-note">※ 画面は開発中のものです。</p>
+    </section>
+
+    <h2>このゲームについて</h2>
+    <section class="desc" aria-label="説明">
+      <p>雪の降る架空の国。あなたは「第七区書類処理局」に採用された、新任の職員です。期限の式典の日までに、一千万枚の書類をすべて処理しなければなりません。</p>
+      <p>毎日9時から17時まで。17時のベルで日報を出し、タイムカードを押して一日が終わります。書いて、買って、並べて、仕事はどんどん楽になっていく。けれど、書類の山の中には、仕事のほかにも何かがまぎれているようです。</p>
+      <p>約21日間、数時間で遊びきれる、ひとりの職員の物語です。</p>
+      <ul>
+        <li>無料で遊べます。日の終わりなどに広告が表示されます。「広告をはずす」（¥1,000・買い切り）で広告が消えます。</li>
+        <li>iPhone、iPad、iPhone Duo（たたむ／ひらく）に対応しています。</li>
+        <li>セーブは iCloud で、同じ Apple アカウントのほかの端末とそろいます。</li>
+      </ul>
+    </section>
+
+    <h2>情報</h2>
+    <dl class="info">
+      <div><dt>デベロッパ</dt><dd>勇者野良猫の部屋</dd></div>
+      <div><dt>カテゴリ</dt><dd>ゲーム（シミュレーション・アドベンチャー）</dd></div>
+      <div><dt>対応</dt><dd>iPhone・iPad・iPhone Duo</dd></div>
+      <div><dt>言語</dt><dd>日本語</dd></div>
+      <div><dt>年齢</dt><dd>9+</dd></div>
+      <div><dt>価格</dt><dd>無料（広告あり）<br>App 内課金：広告をはずす ¥1,000（買い切り）</dd></div>
+      <div><dt>状態</dt><dd>近日配信</dd></div>
+      <div><dt>著作権</dt><dd>© 2026 勇者野良猫の部屋</dd></div>
+    </dl>
+
+    <h2>ページ</h2>
+    <ul class="links">
+      <li><a href="privacy.html">プライバシー ポリシー</a></li>
+      <li><a href="support.html">サポート・お問い合わせ</a></li>
+      <li><a href="credits.html">クレジット</a></li>
+    </ul>
+
+    <p class="fiction">この物語はフィクションです。登場する国・人物・団体は架空のものです。</p>
+    <footer>© 2026 勇者野良猫の部屋</footer>
+  </div>
+</main>
+
+<script>
+document.documentElement.classList.add("js");
+(function () {
+  // 端末 の きりかえ（タブ）
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function select(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) tab.focus();
+    update(document.getElementById(tab.getAttribute("aria-controls")));
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { select(t, false); });
+    t.addEventListener("keydown", function (e) {
+      var n = null;
+      if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+      if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+      if (e.key === "Home") n = tabs[0];
+      if (e.key === "End") n = tabs[tabs.length - 1];
+      if (n) { e.preventDefault(); select(n, true); }
+    });
+  });
+
+  // まえ・つぎ の ボタン
+  function update(g) {
+    var row = g.querySelector(".shots-row");
+    var max = row.scrollWidth - row.clientWidth - 2;
+    g.querySelector(".prev").disabled = row.scrollLeft <= 2;
+    g.querySelector(".next").disabled = row.scrollLeft >= max;
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".gallery"), function (g) {
+    var row = g.querySelector(".shots-row");
+    function step(dir) {
+      var li = row.querySelector("li");
+      var w = li ? li.getBoundingClientRect().width + 14 : row.clientWidth * 0.8;
+      row.scrollBy({ left: dir * w, behavior: "smooth" });
+    }
+    g.querySelector(".prev").addEventListener("click", function () { step(-1); });
+    g.querySelector(".next").addEventListener("click", function () { step(1); });
+    row.addEventListener("scroll", function () { update(g); }, { passive: true });
+    window.addEventListener("resize", function () { update(g); });
+    update(g);
+  });
+
+  // キービジュアル に 四角 い 雪（うごき を へらす 設定 の とき は ふらせない）
+  var canvas = document.querySelector(".hero canvas");
+  if (!canvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var ctx = canvas.getContext("2d");
+  var flakes = [], W = 0, H = 0, unit = 3;
+  function resize() {
+    var r = canvas.getBoundingClientRect();
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = canvas.width = Math.round(r.width * dpr);
+    H = canvas.height = Math.round(r.height * dpr);
+    unit = Math.max(2, Math.round(W / 480));
+    var n = Math.round(W * H / (unit * unit * 900));
+    flakes = [];
+    for (var i = 0; i < n; i++) flakes.push(make(Math.random() * H));
+  }
+  function make(y) {
+    var s = Math.random() < 0.25 ? 2 : 1;
+    return { x: Math.random() * W, y: y, s: s, v: (0.3 + Math.random() * 0.5) * s, d: Math.random() * 6.28, a: 0.45 + Math.random() * 0.45 };
+  }
+  function frame() {
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      f.y += f.v * unit * 0.5;
+      f.d += 0.01;
+      f.x += Math.sin(f.d) * 0.3 * unit * 0.5;
+      if (f.y > H) { flakes[i] = make(-unit * 2); continue; }
+      var size = f.s * unit;
+      ctx.fillStyle = "rgba(235,238,245," + f.a + ")";
+      ctx.fillRect(Math.round(f.x / unit) * unit, Math.round(f.y / unit) * unit, size, size);
+    }
+    requestAnimationFrame(frame);
+  }
+  window.addEventListener("resize", resize);
+  resize();
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
