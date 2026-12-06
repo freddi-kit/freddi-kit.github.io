@@ -6,6 +6,8 @@ html,body {
 
 #toppage_canvas{
   canvas{
+    // 行 の 中 に 置くと 下 に すき間 が でき、縦 の スクロールバー で 幅 が へって メニュー が 下 に 落ちる
+    display: block;
     margin: 0;
     padding: 0;
   }
@@ -40,11 +42,13 @@ $check-sizes:(
 
 
   @include responsible_if(large){
+    // 絵 の 右 の 残り を ぜんぶ 使う（スクロールバー が あっても 下 に 落ちない）
+    display: block;
+    overflow: hidden;
     height:100vh;
-    width:50vw;
   }
   @include responsible_if(){
-    width:100vw;
+    width:100%;
   }
   .sns_menu{
     // 中央揃え用
