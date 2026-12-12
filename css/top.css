@@ -1,0 +1,112 @@
+/* トップページ。左（スマホでは上）は p5.js の絵、右はプロフィール */
+
+:root {
+  --bg: #161616;
+  --panel-line: #2a2a2a;
+  --text: #ececec;
+  --muted: #9a9a9a;
+  --faint: #6b6b6b;
+  --red: rgba(255, 60, 60, 0.75);
+  --green: rgba(60, 255, 110, 0.75);
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+
+#toppage_canvas canvas { display: block; }
+
+/* パソコン：絵は左半分に止めて、右だけスクロールする */
+@media (min-width: 641px) {
+  /* p5.js の windowWidth はスクロールバーを含まないので、50vw ではなく 50% でそろえる */
+  #toppage_canvas { position: fixed; top: 0; left: 0; height: 100vh; overflow: hidden; }
+  .panel { margin-left: 50%; min-height: 100vh; display: flex; align-items: center; border-left: 1px solid var(--panel-line); }
+}
+
+.panel .inner { width: 100%; max-width: 480px; margin: 0 auto; padding: 64px 40px; box-sizing: border-box; }
+
+@media (max-width: 640px) {
+  .panel .inner { padding: 40px 24px 56px; }
+}
+
+/* 名前：タイトルの絵と同じく、赤と緑にずれる */
+.name {
+  margin: 0;
+  font-size: 44px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+  text-shadow: -2px 0 var(--red), 2px 0 var(--green);
+}
+.name:hover { animation: glitch 0.4s steps(2) 2; }
+@keyframes glitch {
+  0%   { text-shadow: -2px 0 var(--red), 2px 0 var(--green); }
+  50%  { text-shadow: 3px 0 var(--red), -3px 0 var(--green); }
+  100% { text-shadow: -2px 0 var(--red), 2px 0 var(--green); }
+}
+@media (prefers-reduced-motion: reduce) { .name:hover { animation: none; } }
+
+.sub { margin: 8px 0 0; color: var(--muted); font-size: 14px; letter-spacing: 0.04em; }
+.role { margin: 20px 0 0; font-size: 17px; line-height: 1.5; font-weight: 600; }
+.bio { margin: 10px 0 0; color: var(--muted); font-size: 14px; line-height: 1.7; }
+
+/* ボタンとアイコン */
+.links { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 9px 16px; border-radius: 999px;
+  border: 1px solid #3a3a3a; font-size: 14px; font-weight: 600;
+  transition: border-color 0.15s, background 0.15s;
+}
+.btn:hover { border-color: #777; }
+.btn.primary { background: var(--text); color: #111; border-color: var(--text); }
+.btn.primary:hover { background: #fff; }
+.icons { display: flex; gap: 6px; margin-left: 4px; }
+.icons a {
+  width: 38px; height: 38px; display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 50%; color: var(--muted); font-size: 18px; transition: color 0.15s, background 0.15s;
+}
+.icons a:hover { color: var(--text); background: #242424; }
+
+/* 見出しつきのまとまり */
+section { margin-top: 44px; }
+h2 {
+  margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--faint);
+}
+
+.list { list-style: none; margin: 0; padding: 0; }
+.list li { border-top: 1px solid var(--panel-line); }
+.list li:last-child { border-bottom: 1px solid var(--panel-line); }
+.list a { display: grid; grid-template-columns: 44px 1fr; gap: 2px 12px; padding: 11px 0; }
+.list .year { grid-row: span 2; color: var(--faint); font-size: 13px; font-variant-numeric: tabular-nums; padding-top: 1px; }
+.list .t { font-size: 14px; line-height: 1.45; }
+.list .ev { font-size: 12px; color: var(--muted); }
+.list a:hover .t { text-decoration: underline; text-decoration-color: var(--red); text-underline-offset: 3px; }
+
+.books { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.books a {
+  display: block; height: 100%; box-sizing: border-box; padding: 12px 14px; border-radius: 10px;
+  background: #1e1e1e; font-size: 13px; line-height: 1.45; transition: background 0.15s;
+  word-break: auto-phrase; /* 日本語の書名を文節で折り返す */
+}
+.books a:hover { background: #262626; }
+.books small { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; }
+
+.more { display: inline-block; margin-top: 12px; font-size: 13px; color: var(--muted); }
+.more:hover { color: var(--text); }
+
+.apps { display: flex; gap: 20px; flex-wrap: wrap; }
+.apps a { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 96px; font-size: 12px; line-height: 1.3; text-align: center; color: var(--text); }
+.apps a:hover { color: var(--muted); }
+.apps img { width: 64px; height: 64px; border-radius: 22.5%; }
+.apps .soon { font-size: 11px; color: #e0544a; }
+
+footer { margin-top: 48px; font-size: 12px; color: var(--faint); }

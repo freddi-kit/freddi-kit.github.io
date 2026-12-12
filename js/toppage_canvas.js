@@ -1,3 +1,4 @@
+// p5.js 2.x 用。描くものは前と同じ（ノイズの上に、赤と緑にぶれるタイトル）
 
 // 描く画像とかをObjectとして管理するためのクラス
 // これ継承してほしい・・・
@@ -7,9 +8,10 @@ class drawObject {
 }
 
 class titleObject extends drawObject {
-  constructor() {
+  // p5.js 2.x には preload がないので、読み込んだ画像を受け取る
+  constructor(title_image) {
     super();
-    this.title_image = loadImage("./media/title.png");
+    this.title_image = title_image;
     this.in_counter = 1;
     this.sin_counter = 1;
   }
@@ -75,14 +77,13 @@ function setupWindow() {
   resizeCanvas(winSetWidth, winSetHeight);
 }
 
-function preload() { title = new titleObject(); }
-
-function setup() {
+async function setup() {
   cnv = createCanvas(windowWidth / 2, windowHeight);
   cnv.parent("toppage_canvas");
   setupWindow();
   noSmooth();
   imageMode(CENTER);
+  title = new titleObject(await loadImage("./media/title.png"));
 }
 
 function draw() {
@@ -91,7 +92,7 @@ function draw() {
   background(41, 41, 41);
   noises.draw();
 
-  title.draw();
+  if (title) title.draw();
 }
 
 function windowResized() { setupWindow(); }

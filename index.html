@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="ja">
 <head>
   <title>勇者野良猫の部屋</title>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="freddi（秋 勇紀）のサイト。iOS、Swift、Swift コンパイラ。">
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.6.0/p5.min.js"></script>
-  <script src="./js/toppage_canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@2.4.0/lib/p5.min.js"></script>
+  <script src="./js/toppage_canvas.js"></script>
   <script async src="https://www.googletagmanager.com/gtag/js?id=UA-117086829-1"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -16,43 +17,68 @@
     gtag('config', 'UA-117086829-1');
   </script>
 
-
-  <link href="https://use.fontawesome.com/releases/v5.0.6/css/all.css" rel="stylesheet">
-  <link href="css/style.min.css?v=2" rel="stylesheet">
-  <style>
-    .apps { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 28px; }
-    .apps a { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 120px; color: white; text-decoration: none; font-family: -apple-system, "Hiragino Sans", sans-serif; font-size: 13px; line-height: 1.3; text-align: center; }
-    .apps a:visited { color: white; }
-    .apps a:hover { color: #9a9a9a; }
-    .apps img { width: 72px; height: 72px; border-radius: 22.5%; }
-    .apps .soon { font-size: 11px; color: #e0544a; }
-    .resume { margin-top: 24px; text-align: center; font-family: -apple-system, "Hiragino Sans", sans-serif; font-size: 14px; }
-    .resume a { color: white; text-decoration: none; }
-    .resume a:visited { color: white; }
-    .resume a:hover { color: #9a9a9a; }
-    .resume .sep { color: #666; margin: 0 8px; }
-  </style>
-
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+  <link href="css/top.css?v=1" rel="stylesheet">
 </head>
 <body>
   <div id="toppage_canvas"></div>
-  <div class="menu_block">
-    <div class="sns_menu">
-      <div class="sns_icons_menu">
-        <a href="https://twitter.com/___freddi___"><i class="fab fa-twitter"></i></a>
-        <a href="https://github.com/freddi-kit"><i class="fab fa-github"></i></a>
-        <a href="https://www.slideshare.net/YukiAki"><i class="fab fa-slideshare"></i></a>
-        <div></div>
-        <a href="game"><i class="fas fa-gamepad"></i></a>
-      </div>
-      <div class="apps">
-        <a href="game/platonica-fretanica/"><img src="game/platonica-fretanica/img/icon-256.webp" alt="">Platonica Fretanica</a>
-        <a href="game/docs-docs/"><img src="game/docs-docs/img/icon-256.webp" alt="">Docs! Docs!<span class="soon">近日配信</span></a>
-      </div>
-      <div class="resume">
-        <a href="resume.pdf"><i class="fas fa-file-alt"></i> Resume (PDF)</a><span class="sep">/</span><a href="resume-ja.pdf">日本語</a>
-      </div>
+
+  <main class="panel">
+    <div class="inner">
+      <header>
+        <h1 class="name">Yuki Aki</h1>
+        <p class="sub">秋 勇紀 · freddi</p>
+        <p class="role">Software Engineer at Yappli — iOS, Swift and the Swift compiler.</p>
+        <p class="bio">Builds large-scale iOS apps, contributes to the Swift compiler, speaks at conferences around the world, and translates software engineering books into Japanese.</p>
+      </header>
+
+      <nav class="links">
+        <a class="btn primary" href="resume.pdf"><i class="fa-solid fa-file-lines"></i>Resume</a>
+        <a class="btn" href="resume-ja.pdf">日本語</a>
+        <span class="icons">
+          <a href="https://github.com/freddi-kit" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://x.com/___freddi___" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://www.linkedin.com/in/%F0%9F%8D%A3yuki-aki-9a7279158/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://speakerdeck.com/freddi" aria-label="Speaker Deck"><i class="fa-brands fa-speaker-deck"></i></a>
+        </span>
+      </nav>
+
+      <section>
+        <h2>Recent talks</h2>
+        <ul class="list">
+          <li><a href="https://speakerdeck.com/freddi/why-does-our-swift-code-work-understanding-swift-through-platforms-runtime-and-the-compiler">
+            <span class="year">2026</span><span class="t">Why Does Our Swift Code Work?</span><span class="ev">SwiftLeeds 2026 · iPlayground 2026</span></a></li>
+          <li><a href="https://kwdc.dev/en/2025/speaker/8/">
+            <span class="year">2025</span><span class="t">Understand Swift's Performance from the Array</span><span class="ev">KWDC25 · iPlayground 2025</span></a></li>
+          <li><a href="https://kwdc.dev/en/2024/speaker/22">
+            <span class="year">2024</span><span class="t">Become an Early Adopter of the Xcode's Next Generation</span><span class="ev">KWDC24</span></a></li>
+          <li><a href="https://speakerdeck.com/freddi/deep-dive-into-any-and-some">
+            <span class="year">2023</span><span class="t">Deep Dive into "any" and "some"</span><span class="ev">SwiftHeroes 2023 · Do iOS 2023</span></a></li>
+        </ul>
+        <a class="more" href="https://speakerdeck.com/freddi">All talks on Speaker Deck →</a>
+      </section>
+
+      <section>
+        <h2>Translated books</h2>
+        <ul class="books">
+          <li><a href="https://www.amazon.co.jp/dp/4798068160">Good Code, Bad Code<small>Tom Long</small></a></li>
+          <li><a href="https://www.amazon.co.jp/dp/4798069752">セキュアなソフトウェアの設計と開発<small>Loren Kohnfelder</small></a></li>
+          <li><a href="https://www.amazon.co.jp/dp/479807215X">クリエイティブプログラマー<small>Wouter Groeneveld</small></a></li>
+          <li><a href="https://www.amazon.co.jp/dp/4798073458">ストリートコーダー<small>Sedat Kapanoğlu</small></a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Games</h2>
+        <div class="apps">
+          <a href="game/platonica-fretanica/"><img src="game/platonica-fretanica/img/icon-256.webp" alt="">Platonica Fretanica</a>
+          <a href="game/docs-docs/"><img src="game/docs-docs/img/icon-256.webp" alt="">Docs! Docs!<span class="soon">近日配信</span></a>
+        </div>
+        <a class="more" href="game">All games →</a>
+      </section>
+
+      <footer>© freddi</footer>
     </div>
-  </div>
+  </main>
 </body>
 </html>
