@@ -18,7 +18,8 @@
   </script>
 
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
-  <link href="css/top.css?v=1" rel="stylesheet">
+  <link href="css/top.css?v=2" rel="stylesheet">
+  <script src="./js/top.js" defer></script>
 </head>
 <body>
   <div id="toppage_canvas"></div>
@@ -26,15 +27,14 @@
   <main class="panel">
     <div class="inner">
       <header>
-        <h1 class="name">Yuki Aki</h1>
-        <p class="sub">秋 勇紀 · freddi</p>
-        <p class="role">Software Engineer at Yappli — iOS, Swift and the Swift compiler.</p>
-        <p class="bio">Builds large-scale iOS apps, contributes to the Swift compiler, speaks at conferences around the world, and translates software engineering books into Japanese.</p>
+        <h1 class="name" data-text="Yuki Aki" aria-label="Yuki Aki" title="click me">Yuki Aki</h1>
+        <p class="sub reveal" style="--d:1">秋 勇紀 · freddi</p>
+        <p class="role reveal" style="--d:2">Software Engineer at Yappli — iOS, Swift and the Swift compiler.</p>
+        <p class="bio reveal" style="--d:3">Builds large-scale iOS apps, contributes to the Swift compiler, speaks at conferences around the world, and translates software engineering books into Japanese.</p>
       </header>
 
-      <nav class="links">
+      <nav class="links reveal" style="--d:4">
         <a class="btn primary" href="resume.pdf"><i class="fa-solid fa-file-lines"></i>Resume</a>
-        <a class="btn" href="resume-ja.pdf">日本語</a>
         <span class="icons">
           <a href="https://github.com/freddi-kit" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
           <a href="https://x.com/___freddi___" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
@@ -43,7 +43,7 @@
         </span>
       </nav>
 
-      <section>
+      <section class="reveal">
         <h2>Recent talks</h2>
         <ul class="list">
           <li><a href="https://speakerdeck.com/freddi/why-does-our-swift-code-work-understanding-swift-through-platforms-runtime-and-the-compiler">
@@ -58,7 +58,7 @@
         <a class="more" href="https://speakerdeck.com/freddi">All talks on Speaker Deck →</a>
       </section>
 
-      <section>
+      <section class="reveal">
         <h2>Translated books</h2>
         <ul class="books">
           <li><a href="https://www.amazon.co.jp/dp/4798068160">Good Code, Bad Code<small>Tom Long</small></a></li>
@@ -68,7 +68,7 @@
         </ul>
       </section>
 
-      <section>
+      <section class="reveal">
         <h2>Games</h2>
         <div class="apps">
           <a href="game/platonica-fretanica/"><img src="game/platonica-fretanica/img/icon-256.webp" alt="">Platonica Fretanica</a>
@@ -77,7 +77,7 @@
         <a class="more" href="game">All games →</a>
       </section>
 
-      <footer>© freddi</footer>
+      <footer class="reveal">© freddi</footer>
     </div>
   </main>
 </body>
